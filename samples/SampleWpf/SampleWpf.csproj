@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>SampleWpf</AssemblyName>
+    <RootNamespace>SampleWpf</RootNamespace>
+    <StartupObject>SampleWpf.Program</StartupObject>
+    <DebugType>portable</DebugType>
+  </PropertyGroup>
+
+</Project>

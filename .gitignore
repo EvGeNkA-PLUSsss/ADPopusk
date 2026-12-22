@@ -1,0 +1,13 @@
+# Build outputs and large local release binaries (published via GitHub Releases)
+bin/
+obj/
+artifacts/
+dist/
+
+# User-specific IDE files
+.vs/
+*.user
+*.suo
+
+# Test signing material
+*.pfx
